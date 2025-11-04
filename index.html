@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kalkulator Harga Kopi</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+ <h1>Kalkulator Harga Kopi</h1>
+ <form id="formkopi">
+    <label>Harga Per Gelas (Rp):</label>
+     <input type="number" name="" id="harga" value="15000"><br><br>
+    
+    <label>Jumlah Pesanan:</label>
+    <input type="number" name="" id="jumlah" placeholder="masukkan jumlah">
+    <br><br>
+    <label>Diskon (%):</label>
+    <input type="number" name="" id="diskon" value="5">
+    <br><br>
+    <button type="button" onclick="hitung()">Hitung Total</button>
+    </form>
+    
+    <h3 id="hasil"></h3>
+   </div>
+   <script src="script.js"></script>
+</body>
+</html>
